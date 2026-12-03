@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo scripts" verbose="1">
+  <test name="UI scripts">
+    <classes>
+      <class name="scripts.LoginScript"/>
+      <class name="scripts.CartCheckoutScript"/>
+    </classes>
+  </test>
+</suite>
